@@ -22,5 +22,4 @@ Este proyecto hace uso de una Esp32, un DHT11, un higrómetro FC.28, una pantall
 
 
 
-![Captura](https://github.com/ctalero/smart-pot/assets/144404746/2d5a7dd3-8dce-4b2e-9d16-0666790e6881)
 
