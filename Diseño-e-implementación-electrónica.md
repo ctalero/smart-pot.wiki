@@ -1,5 +1,6 @@
 Diseño esquemático del circuito:
 
+![Captura](https://github.com/ctalero/smart-pot/assets/144404746/2d5a7dd3-8dce-4b2e-9d16-0666790e6881)
 
 Diseño PCB layout:
 
@@ -11,6 +12,7 @@ Imagen 3D del diseño final de la PCB:
 
 Fotografía de la PCB fabricada:
 
+![32fca419-995f-4aef-aff7-a33fe2701823](https://github.com/ctalero/smart-pot/assets/146844443/7fbf512d-63d3-44d4-af14-4777b3967bfe)
 
 
 Imagen PCB con componentes soldados:
