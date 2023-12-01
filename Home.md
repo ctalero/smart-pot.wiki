@@ -1,5 +1,10 @@
 # Welcome to our project, Smart Pot.
 
+Members: 
+- Carlos Andrés Talero Malvido (ctalero@unal.edu.co)
+- Valentina Carreño Granados (vcarreno@unal.edu.co)
+- Jacobo Duran Barreiro (jaduranb@unal.edu.co)
+
 This project is intended to create a greenhouse portable alternative for household plants.
 
 The main purpose of this project is to assist the user to detect and register different data entry from the current plant, and to show said information on the device's screen, a website main page and also to receive notifications through WhatsApp.
@@ -11,6 +16,8 @@ This project makes use of an Esp32, a DHT11 sensor, an FC-28 Soil Moisture Senso
 La objetivo principal de este proyecto es crear una alternativa portable de invernadero para plantas de hogar.
 
 La funcion principal es asistir detectando y generando registro los distintos datos de la planta dados por sensores incorporados al prototipo, y visualizar dicha informacion en la pantalla del dispositivo, en la pagina principal de un sitio web y tambien recibir notificaciones a traves de Whatsapp.
+
+
 
 Este proyecto hace uso de una Esp32, un DHT11, un higrometro FC.28, una pantalla ssd1306, u modulo de carga TP4056 y otros componentes.
 
