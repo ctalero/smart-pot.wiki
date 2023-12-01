@@ -17,6 +17,7 @@ La objetivo principal de este proyecto es crear una alternativa portable de inve
 
 La funcion principal es asistir detectando y generando registro los distintos datos de la planta dados por sensores incorporados al prototipo, y visualizar dicha informacion en la pantalla del dispositivo, en la pagina principal de un sitio web y tambien recibir notificaciones a traves de Whatsapp.
 
+![POSTERSMARTPOT_CARREÑO_TALERO_DURAN _page-0001](https://github.com/ctalero/smart-pot/assets/142280379/8ad7eb69-c758-4204-8491-9ba98de3549f)
 
 
 Este proyecto hace uso de una Esp32, un DHT11, un higrometro FC.28, una pantalla ssd1306, u modulo de carga TP4056 y otros componentes.
